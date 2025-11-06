@@ -1,0 +1,128 @@
+/* general reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+
+}
+/* navbar style */
+.navbar{
+    list-style-type: none;
+    padding: 15px 50px;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+
+}
+/* navbar ceontainr */
+.navbar-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    
+}
+
+/* logo */
+.logo {
+    font-size: 24px;
+    color: rgb(196, 21, 21);
+    text-decoration: none;
+}
+/* navbar link */
+.navbar-link li{
+    margin-left: 20px;
+    
+
+}
+.navbar-link a {
+    font-size: 18px;
+    text-decoration: none;
+    color: blue;
+    
+}
+.sabbir {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sabbir img {
+    border-radius: 10px;
+}
+/*collection */
+.collection {
+    text-align: center;
+    padding: 49px 15px;
+
+}
+h2 {
+    text-align: center;
+}
+.collection-g {
+    display: flex;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 15px;
+    gap: 30px
+}
+.juba {
+    width: 259px;
+    border: 1px solid black;
+    border-radius: 8px;
+    padding: 16px;
+    color: brown;
+
+}
+.juba img {
+    width: 220px;
+}
+.juba button {
+    margin-top: 19px;
+    padding: 8px 10px;
+    background: rgb(36, 58, 54);
+    color: white;
+    border-radius: 5px;
+    
+
+}
+/* best seller */
+.best-seller {
+    text-align: center;
+    padding: 50px 20px;
+    
+
+}
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    text-align: center;
+    color: brown;
+}
+.product {
+    width: 300px;
+    border: 1px solid black;
+}
+.product img {
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+}
+.product p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.product span {
+    color: black;
+    font-size: 14px;
+    
+}
